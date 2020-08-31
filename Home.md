@@ -3,7 +3,7 @@
 # Welcome to the linuxmuster-artwork wiki!
 
 ## Format template for graphics and presentations
-All graphics/sketches were realized with LibreOffice or Inkscape (Version 0.92).
+All graphics/sketches were realized with LibreOffice or Inkscape (Version 1.0).
 
 In order to achieve a uniform image in the entire documentation and also in presentations, the following specifications are to be implemented.
 
@@ -67,7 +67,7 @@ German version of the entry
 # Willkommen im linuxmuster-artwork Wiki!
 
 ## Formatvorlage für Grafiken und Präsentationen
-Alle Grafiken/Skizzen wurden mit LibreOffice oder Inkscape (Version 0.92) realisiert.
+Alle Grafiken/Skizzen wurden mit LibreOffice oder Inkscape (Version 1.0) realisiert.
 
 Um ein einheitliches Erscheinungsbild in der gesamten Dokumentation und auch in Präsentationen zu erreichen, sind die folgenden Vorgaben umzusetzen.
 
